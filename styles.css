@@ -640,3 +640,27 @@ body.home-condensed .notice-category h3{margin-top:20px}
 .hero-publications-static{flex-wrap:wrap;align-items:flex-end}
 .hero-publications-static .publication-cover-pending{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:14px;background:#edf2f3;color:#071c32;text-align:center;border:1px solid #c4d2d7}
 .publication-cover-pending strong{font:400 24px/1.15 var(--serif)}.publication-cover-pending small{font-size:11px;color:#63717a}
+
+/* People's portraits turn to full color when their card is active. */
+.staff-photo,
+.member-photo,
+.director-portrait > img,
+.research-featured-researcher img {
+  filter: grayscale(1);
+  transition: filter .3s ease;
+}
+.staff-card:is(:hover, :focus-within) .staff-photo,
+.member-card:is(:hover, :focus-within) .member-photo,
+.director-portrait:is(:hover, :focus-within) > img,
+.research-featured:is(:hover, :focus-within) .research-featured-researcher img,
+.research-featured-researcher:is(:hover, :focus-within) img {
+  filter: grayscale(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .staff-photo,
+  .member-photo,
+  .director-portrait > img,
+  .research-featured-researcher img {
+    transition: none;
+  }
+}
