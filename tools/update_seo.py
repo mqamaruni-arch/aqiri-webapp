@@ -9,8 +9,11 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://www.aqiri.org'
 ORG = 'Al-Qamar Islamic Research Institute'
 LOGO = BASE + '/assets/al-qamar-seal-transparent-v3.png'
-NOINDEX = {'book.html','person-profile.html','on-work-2026-01-registration.html','diploma-admission-form.html','report-security-issue.html','report-copyright-infringement.html','conferences.html','advisory-council.html','postdoctoral-fellows.html'}
+NOINDEX = {'book.html','person-profile.html','on-work-2026-01-registration.html','diploma-admission-form.html','report-security-issue.html','report-copyright-infringement.html','conference-2026-registration.html','advisory-council.html','postdoctoral-fellows.html'}
 COPY = {
+ 'conferences.html': ('Conferences | AQIRI', 'Explore AQIRI’s 3rd International Conference in Lahore, 26 December 2026. Find speakers, deadlines, fees, and registration.'),
+ 'conference-2026.html': ('3rd International Conference 2026 | AQIRI', 'Islamic Intellectual Heritage and Contemporary Transformations: join AQIRI in Lahore on 26 December 2026. Speakers, research tracks, fees, and abstract guidelines.'),
+ 'conference-2026-registration.html': ('Conference Registration 2026 | AQIRI', 'Register for AQIRI’s 3rd International Conference. Presenters can submit abstracts and upload research documents; observers can register to attend.'),
  'research.html': ('Research Projects | AQIRI', 'Explore AQIRI research projects on Islamic economic resources, celestial commons, and halal certification in Nigeria.'),
  'halal-certification-nigeria.html': ('Halal Certification in Nigeria Research | AQIRI', 'Research Fellow Abba A. Dandago examines halal certification, Shari’a regulations, awareness, and economic implications in Nigeria at AQIRI.'),
  'economic-resources-islamic-state.html': ('Islamic State Economic Resources Research | AQIRI', 'Research Fellow Ibraheem Abdulwahab Abdulkareem studies kharāj, siyāsah sharʿiyyah, and comprehensive development in the modern state at AQIRI.'),

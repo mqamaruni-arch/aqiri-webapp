@@ -11,3 +11,6 @@ __pycache__/
 
 /private-workshop-data/*.lock
 /private-workshop-data/.registration-*
+
+/private-conference-data/*
+!/private-conference-data/.htaccess

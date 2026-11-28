@@ -37,6 +37,9 @@ jobs:
             library-site/**
             tools/**
             DEPLOY_NAMECHEAP.md
+            private-conference-data/*/**
+            private-conference-data/*.lock
+            private-conference-data/.pending-*
             private-workshop-data/*.csv
             private-workshop-data/*.lock
             private-workshop-data/.registration-*

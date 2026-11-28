@@ -1,5 +1,5 @@
 (() => {
-  const sessionKey = 'aqiri-news-popup-seen';
+  const sessionKey = 'aqiri-news-popup-seen-conference-2026';
   const sourceUrl = 'news-and-events.html';
   try { if (sessionStorage.getItem(sessionKey)) return; } catch (_) { /* Storage may be disabled. */ }
 
